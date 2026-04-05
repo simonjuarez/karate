@@ -1,0 +1,13 @@
+{
+  "name": "karate-api-framework",
+  "version": "1.0.0",
+  "description": "Framework de automatización BDD para APIs con Karate Framework - Account Profile Service",
+  "scripts": {
+    "test": "mvn test",
+    "test:smoke": "mvn test -Dtest=AccountProfileRunner",
+    "test:dev": "mvn test -Dkarate.env=dev",
+    "test:qa": "mvn test -Dkarate.env=qa",
+    "test:staging": "mvn test -Dkarate.env=staging",
+    "report": "open target/karate-reports/karate-summary.html"
+  }
+}
