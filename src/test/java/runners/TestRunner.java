@@ -11,6 +11,13 @@ import org.junit.jupiter.api.AfterAll;
  * Uso:
  * - mvn test -Dtest=TestRunner
  * - mvn test (ejecuta todos los runners por defecto)
+ * 
+ * Dominios disponibles:
+ * - JSONPlaceholder (https://jsonplaceholder.typicode.com)
+ * - Reqres.in (https://reqres.in)
+ * - Fake Store API (https://fakestoreapi.com)
+ * - PokeAPI (https://pokeapi.co)
+ * - Dog CEO API (https://dog.ceo)
  */
 public class TestRunner {
 
